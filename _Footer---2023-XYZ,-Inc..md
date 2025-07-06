@@ -1,0 +1,1 @@
+people lie, people betray but codes are true they don't pretend .
